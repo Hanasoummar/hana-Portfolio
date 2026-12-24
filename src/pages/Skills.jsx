@@ -231,14 +231,15 @@ const skillCategories = [
   {
     title: 'Databases & Cloud',
     icon: '🗄️',
-    skills: [
-      ['PostgreSQL', 82],
-      ['SQL Server', 76],
-      ['Oracle / PL-SQL', 74],
-      ['MongoDB', 60],
-      ['Data Modeling (Star Schema)', 75],
-      ['OCI (Oracle Cloud)', 62],
-    ],
+  skills: [
+  ['PostgreSQL', 82],
+  ['SQL Server', 76],
+  ['Oracle / PL-SQL', 74],
+  ['MongoDB', 60],
+  ['Data Modeling (Star Schema)', 75],
+  ['OCI (Oracle Cloud)', 62],
+  ['AWS', 55],
+],
   },
   {
     title: 'ETL & Data Engineering',
@@ -254,15 +255,20 @@ const skillCategories = [
   {
     title: 'Dev Tools & Deployment',
     icon: '🚀',
-    skills: [
-      ['Git / GitHub', 88],
-      ['FastAPI', 84],
-      ['REST APIs', 78],
-      ['Streamlit', 76],
-      ['Jupyter', 72],
-      ['Docker', 65],
-      ['Flask', 58],
-    ],
+   skills: [
+  ['Git / GitHub', 88],
+  ['FastAPI', 84],
+  ['REST APIs', 78],
+  ['Streamlit', 76],
+  ['Jupyter', 72],
+  ['Docker', 65],
+  ['MLflow', 65],
+  ['GitHub Actions', 60],
+  ['CI/CD', 58],
+  ['MLOps', 60],
+  ['Great Expectations', 65],
+  ['Flask', 58],
+],
   },
   {
     title: 'Web Scraping',
@@ -342,7 +348,7 @@ function Skills() {
           <div className="neofetch-info">
             <div className="neofetch-line">
               <span className="neofetch-label">OS</span>
-              <span className="neofetch-value">Junior Data Scientist & AI Engineer </span>
+              <span className="neofetch-value">Data Scientist & AI Engineer </span>
             </div>
             <div className="neofetch-line">
               <span className="neofetch-label">Kernel</span>
@@ -350,7 +356,7 @@ function Skills() {
             </div>
             <div className="neofetch-line">
               <span className="neofetch-label">Uptime</span>
-              <span className="neofetch-value">2+ years hands-on experience</span>
+              <span className="neofetch-value">Building projects & AI solutions</span>
             </div>
             <div className="neofetch-line">
               <span className="neofetch-label">Packages</span>

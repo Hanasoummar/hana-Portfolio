@@ -12,38 +12,40 @@ function Home() {
   const [currentProject, setCurrentProject] = useState(0)
   const timelineReveal = useScrollReveal()
 
-  const projects = [
-    {
-      number: '01',
-      title: 'AI Ticket Similarity Assistant',
-      tags: ['NLP', 'RAG', 'FastAPI', 'ChromaDB'],
-      desc: 'Enterprise semantic search system built at Oracle R&D. Automated support ticket grouping using sentence embeddings, ChromaDB vector search, and cross-encoder reranking — deployed with FastAPI and React.js.',
-      stats: ['🏢 Oracle R&D', '⚡ Production'],
-      image: '/assets/project-oracle.png',
-      github: null,
-      demo: null
-    },
-    {
-      number: '02',
-      title: 'HR Analytics Dashboard',
-      tags: ['Tableau', 'Python', 'Faker', 'BI'],
-      desc: 'End-to-end HR analytics solution built from scratch: generated a synthetic dataset of 8,950 employees using Python and Faker, then designed a two-view Tableau dashboard for leadership and HR ops — uncovering retention patterns, pay gaps, and workforce distribution.',
-      stats: ['👥 8,950 employees', '📊 Tableau'],
-      image: '/assets/project-hr.png',
-      github: 'https://github.com/Hanasoummar/Hr_Analytics_Dashboard',
-      demo: null
-    },
-    {
-      number: '03',
-      title: 'DarijaBERT LoRA Fine-Tuning',
-      tags: ['LLM', 'LoRA', 'HuggingFace', 'NLP'],
-      desc: 'Fine-tuned SI2M-Lab/DarijaBERT using LoRA (PEFT) for efficient domain-specific classification of low-resource Moroccan dialectal Arabic. Full pipeline: dataset → preprocessing → tokenization → fine-tuning → evaluation → visualization.',
-      stats: ['🎯 79.67% Accuracy', '🔬 Research-grade'],
-      image: '/assets/project-darija.png',
-      github: 'https://github.com/Hanasoummar/DarijaBert_Finetuning',
-      demo: null
-    }
-  ]
+  
+const projects = [
+  {
+    number: '01',
+    title: 'AI Ticket Similarity Assistant',
+    tags: ['NLP', 'Semantic Search', 'ChromaDB', 'FastAPI'],
+    desc: 'Enterprise AI solution developed at Oracle R&D to improve support ticket triage through semantic similarity matching, sentence embeddings, vector search, and cross-encoder reranking. Integrated with FastAPI and React.',
+    stats: ['Oracle R&D', 'Enterprise AI'],
+    image: '/assets/project-oracle.png',
+    github: null,
+    demo: null
+  },
+  {
+    number: '02',
+    title: 'TelcoInsight',
+    tags: ['XGBoost', 'MLflow', 'FastAPI', 'Docker', 'React'],
+    desc: 'End-to-end customer churn prediction platform combining data validation, machine learning, experiment tracking, and model evaluation. Deployed through a FastAPI backend and interactive React application.',
+    stats: ['ROC-AUC: 83.84%', 'End-to-end MLOps'],
+    image: '/assets/project-telco.png',
+    github: 'https://github.com/Hanasoummar/TelcoInsight',
+    demo: null
+  },
+  {
+    number: '03',
+    title: 'NEXTMOVE',
+    tags: ['React', 'TypeScript', 'FastAPI', 'LLMs', 'SQLite', 'Google Sheets'],
+   desc: 'AI-powered job application tracking platform that uses LLMs to extract structured information from job descriptions, manage recruitment workflows, and synchronize application data with Google Sheets.',
+    stats: ['AI Job Extraction', 'Application Management'],
+    image: '/assets/project-nextmove.png',
+    github: 'https://github.com/Hanasoummar/nextmove',
+    demo: null
+  }
+]
+
 
   const nextProject = () => {
     setCurrentProject((prev) => (prev + 1) % projects.length)
@@ -169,22 +171,22 @@ function Home() {
                 <span className="last">Soummar</span>
               </h1>
               <div className="role">
-                whoami<span className="cursor" />
-              </div>
+whoami<span className="cursor" />
+</div>
 
-              <div className="availability-badge">
-                <span className="pulse-dot" />
-                <span>Available for opportunities</span>
-              </div>
+<div className="availability-badge">
+  <span className="pulse-dot" />
+  <span>Available for opportunities</span>
+</div>
 
-              <p className="description">
-                I don't just analyze data. I find the{' '}
-                <span className="highlight">story inside it</span>
-                {' '}and engineer the{' '}
-                <span className="highlight">systems that act on it</span>.
-                From <span className="accent">raw CSV to deployed AI</span> — building{' '}
-                <span className="impact">intelligence that makes a difference</span>.
-              </p>
+<p className="description">
+  I don't just analyze data. I look for the{' '}
+  <span className="highlight">insights behind it</span>
+  {' '}and turn them into{' '}
+  <span className="highlight">practical solutions</span>.
+  From <span className="accent">raw data to deployed AI</span>, I build{' '}
+  <span className="impact">solutions that solve real-world problems</span>.
+</p>
 
               <div className="cta-group">
                 <Link to="/projects" className="cta-primary">
@@ -422,6 +424,8 @@ function Home() {
                   <span className="home-skill-item">PyTorch</span>
                   <span className="home-skill-item">TensorFlow</span>
                   <span className="home-skill-item">Scikit-learn</span>
+                  <span className="home-skill-item">MLflow</span>
+                  <span className="home-skill-item">MLOps</span>
                 </div>
               </div>
 
@@ -491,6 +495,9 @@ function Home() {
                   <span className="home-skill-item">Docker</span>
                   <span className="home-skill-item">Git</span>
                   <span className="home-skill-item">OCI</span>
+                  <span className="home-skill-item">AWS</span>
+                  <span className="home-skill-item">CI/CD</span>
+                  <span className="home-skill-item">GitHub Actions</span>
                   <span className="home-skill-item">Airflow</span>
                   <span className="home-skill-item">Talend</span>
                 </div>

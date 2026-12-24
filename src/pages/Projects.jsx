@@ -138,11 +138,11 @@ const allProjects = [
   {
     id: '01',
     title: 'AI Ticket Similarity Assistant',
-    short_desc: 'Enterprise semantic search system for automated support ticket grouping at Oracle R&D.',
-    tags: ['NLP', 'RAG', 'FastAPI', 'ChromaDB', 'Sentence Transformers', 'Cross-Encoder', 'React.js'],
+    short_desc: 'AI-powered semantic search solution developed at Oracle R&D to identify similar support tickets and improve ticket triage.',
+    tags: ['NLP', 'Semantic Search', 'ChromaDB', 'Sentence Transformers', 'Cross-Encoder', 'FastAPI', 'React'],
     stats: [
       { label: 'Company', value: 'Oracle R&D' },
-      { label: 'Status', value: 'Production' },
+      { label: 'Focus', value: 'Ticket Similarity' },
       { label: 'Duration', value: '6 months' },
     ],
     github: null,
@@ -152,21 +152,36 @@ const allProjects = [
   },
   {
     id: '02',
-    title: 'HR Analytics Dashboard',
-    short_desc: 'End-to-end HR analytics with synthetic data generation and Tableau dashboards.',
-    tags: ['Tableau', 'Python', 'Faker', 'BI', 'Data Visualization', 'HR Analytics'],
+    title: 'TelcoInsight — Customer Churn Prediction',
+    short_desc: 'End-to-end customer churn prediction platform combining data validation, machine learning, experiment tracking, and model evaluation through an interactive web application.',
+    tags: ['Python', 'XGBoost', 'MLflow', 'MLOps', 'Great Expectations', 'FastAPI', 'React', 'Docker', 'CI/CD'],
     stats: [
-      { label: 'Employees', value: '8,950' },
-      { label: 'Tool', value: 'Tableau' },
-      { label: 'Dataset', value: 'Synthetic' },
+      { label: 'Customers', value: '7,043' },
+      { label: 'ROC-AUC', value: '83.84%' },
+      { label: 'Deployment', value: 'Docker' },
     ],
-    github: 'https://github.com/Hanasoummar/Hr_Analytics_Dashboard',
-    image: '/assets/project-hr.png',
-    category: 'Data & BI',
-    date: '2025',
+    github: 'https://github.com/Hanasoummar/TelcoInsight',
+    image: '/assets/project-telco.png',
+    category: 'MLOps',
+    date: '2026',
   },
   {
     id: '03',
+    title: 'NEXTMOVE — Job Application Tracker',
+    short_desc: 'AI-powered job application tracking platform that uses LLMs to extract structured information from job descriptions, manage application workflows, and synchronize data with Google Sheets.',
+    tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'LLMs', 'Gemini', 'Groq', 'SQLite', 'Google Sheets API'],
+    stats: [
+      { label: 'AI Integration', value: 'Gemini & Groq' },
+      { label: 'Database', value: 'SQLite' },
+      { label: 'Integration', value: 'Google Sheets' },
+    ],
+    github: 'https://github.com/Hanasoummar/nextmove',
+    image: '/assets/project-nextmove.png',
+    category: 'AI Applications',
+    date: '2026',
+  },
+  {
+    id: '04',
     title: 'DarijaBERT LoRA Fine-Tuning',
     short_desc: 'Low-resource NLP research: fine-tuned DarijaBERT for Moroccan dialect classification.',
     tags: ['LLM', 'LoRA', 'HuggingFace', 'NLP', 'PEFT', 'DarijaBERT', 'Low-Resource NLP'],
@@ -180,8 +195,24 @@ const allProjects = [
     category: 'NLP Research',
     date: '2025',
   },
+  
   {
-    id: '04',
+    id: '05',
+    title: 'HR Analytics Dashboard',
+    short_desc: 'End-to-end HR analytics with synthetic data generation and Tableau dashboards.',
+    tags: ['Tableau', 'Python', 'Faker', 'BI', 'Data Visualization', 'HR Analytics'],
+    stats: [
+      { label: 'Employees', value: '8,950' },
+      { label: 'Tool', value: 'Tableau' },
+      { label: 'Dataset', value: 'Synthetic' },
+    ],
+    github: 'https://github.com/Hanasoummar/Hr_Analytics_Dashboard',
+    image: '/assets/project-hr.png',
+    category: 'Data & BI',
+    date: '2026',
+  },
+  {
+    id: '06',
     title: 'FINVAULT — Banking Dashboard',
     short_desc: 'Fintech banking analytics dashboard with PostgreSQL, Python EDA, and Power BI.',
     tags: ['Power BI', 'PostgreSQL', 'Python', 'DAX', 'Power Query', 'EDA', 'Banking'],
@@ -196,7 +227,7 @@ const allProjects = [
     date: '2026',
   },
   {
-    id: '05',
+    id: '07',
     title: 'GenAI LinkedIn Post Generator',
     short_desc: 'LLM-powered tool that analyzes writing style and generates tailored LinkedIn posts.',
     tags: ['LLM', 'LangChain', 'Streamlit', 'Llama 3.3', 'Groq API', 'Few-Shot Learning'],
@@ -210,36 +241,7 @@ const allProjects = [
     category: 'Generative AI',
     date: '2025',
   },
-  {
-    id: '06',
-    title: 'Customer Shopping Behavior Analysis',
-    short_desc: 'Retail analytics with Python EDA, SQL queries, and Power BI dashboards.',
-    tags: ['Python', 'SQL', 'PostgreSQL', 'Power BI', 'Retail Analytics', 'EDA'],
-    stats: [
-      { label: 'Subscriber Rate', value: '7.3%' },
-      { label: 'Loyal Customers', value: '79.9%' },
-      { label: 'Revenue Gap', value: '$82K' },
-    ],
-    github: 'https://github.com/Hanasoummar/Customer_Shopping_Behavior',
-    image: '/assets/project-shopping.png',
-    category: 'Data & BI',
-    date: '2024',
-  },
-  {
-    id: '07',
-    title: 'Decision Support System for HR Management',
-    short_desc: 'Complete BI solution with ETL pipelines, data warehouse, and Power BI dashboards.',
-    tags: ['Power BI', 'DAX', 'Talend', 'SQL Server', 'ETL', 'Data Warehouse', 'BI'],
-    stats: [
-      { label: 'ETL Tool', value: 'Talend' },
-      { label: 'Database', value: 'SQL Server' },
-      { label: 'Viz', value: 'Power BI' },
-    ],
-    github: null,
-    image: '/assets/project-hr-bi.png',
-    category: 'Data & BI',
-    date: '2024',
-  },
+
   {
     id: '08',
     title: '3D Indoor Scene Segmentation',
@@ -255,10 +257,49 @@ const allProjects = [
     category: 'Computer Vision',
     date: 'Jul — Sep 2024',
   },
+  {
+    id: '09',
+    title: 'Customer Shopping Behavior Analysis',
+    short_desc: 'Retail analytics with Python EDA, SQL queries, and Power BI dashboards.',
+    tags: ['Python', 'SQL', 'PostgreSQL', 'Power BI', 'Retail Analytics', 'EDA'],
+    stats: [
+      { label: 'Subscriber Rate', value: '7.3%' },
+      { label: 'Loyal Customers', value: '79.9%' },
+      { label: 'Revenue Gap', value: '$82K' },
+    ],
+    github: 'https://github.com/Hanasoummar/Customer_Shopping_Behavior',
+    image: '/assets/project-shopping.png',
+    category: 'Data & BI',
+    date: '2025',
+  },
+  {
+    id: '10',
+    title: 'Decision Support System for HR Management',
+    short_desc: 'Complete BI solution with ETL pipelines, data warehouse, and Power BI dashboards.',
+    tags: ['Power BI', 'DAX', 'Talend', 'SQL Server', 'ETL', 'Data Warehouse', 'BI'],
+    stats: [
+      { label: 'ETL Tool', value: 'Talend' },
+      { label: 'Database', value: 'SQL Server' },
+      { label: 'Viz', value: 'Power BI' },
+    ],
+    github: null,
+    image: '/assets/project-hr-bi.png',
+    category: 'Data & BI',
+    date: '2024',
+  },
 ]
 
-const categories = ['All', 'Enterprise AI', 'NLP Research', 'Generative AI', 'Data & BI', 'Computer Vision']
 
+const categories = [
+  'All',
+  'Enterprise AI',
+  'MLOps',
+  'AI Productivity',
+  'NLP Research',
+  'Generative AI',
+  'Data & BI',
+  'Computer Vision',
+]
 // ─── Main Projects Page ───
 function Projects() {
   const [activeFilter, setActiveFilter] = useState('All')
@@ -289,24 +330,24 @@ function Projects() {
           ═══════════════════════════════════════ */}
       <section className="projects-stats-bar">
         <div className="projects-stat-item">
-          <span className="projects-stat-number">{allProjects.length}</span>
-          <span className="projects-stat-label">Projects</span>
-        </div>
-        <div className="projects-stat-divider" />
-        <div className="projects-stat-item">
-          <span className="projects-stat-number">5</span>
-          <span className="projects-stat-label">Open Source</span>
-        </div>
-        <div className="projects-stat-divider" />
-        <div className="projects-stat-item">
-          <span className="projects-stat-number">3</span>
-          <span className="projects-stat-label">Enterprise</span>
-        </div>
-        <div className="projects-stat-divider" />
-        <div className="projects-stat-item">
-          <span className="projects-stat-number">5</span>
-          <span className="projects-stat-label">Categories</span>
-        </div>
+  <span className="projects-stat-number">{allProjects.length}</span>
+  <span className="projects-stat-label">Projects</span>
+</div>
+<div className="projects-stat-divider" />
+<div className="projects-stat-item">
+  <span className="projects-stat-number">7</span>
+  <span className="projects-stat-label">Public Repositories</span>
+</div>
+<div className="projects-stat-divider" />
+<div className="projects-stat-item">
+  <span className="projects-stat-number">1</span>
+  <span className="projects-stat-label">Oracle R&D Project</span>
+</div>
+<div className="projects-stat-divider" />
+<div className="projects-stat-item">
+  <span className="projects-stat-number">{categories.length - 1}</span>
+  <span className="projects-stat-label">Categories</span>
+</div>
       </section>
 
       {/* ═══════════════════════════════════════
